@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Studeer Nederlands</title>
+<meta name="claude:search" content="Studiewebsite voor Nederlands: zinsdelen (persoonsvorm, onderwerp, werkwoordelijk gezegde, lijdend voorwerp, meewerkend voorwerp, bijwoordelijke bepaling) en onregelmatige werkwoorden met lijst en oefening. Lijkt op een schoolboek.">
+<style>
+:root{--bg:#fff;--ink:#222;--mut:#5f6b6b;--card:#fff;--line:#c4d6d6;--mint:#e3eeee;--head:#f0623f;--acc:#2f7f78;--hl:#fff176;--ok:#1d7a3c;--bad:#b3261e;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#171b1b;--ink:#e8eded;--mut:#9fb0b0;--card:#171b1b;--line:#384545;--mint:#223030;--head:#ff8a6b;--acc:#3f9f96;--hl:#8a7d12;--ok:#6fd08c;--bad:#ff8a80;color-scheme:dark}}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+main{max-width:860px;margin:0 auto;padding:20px 16px 60px}
+h1,h2{color:var(--head);font-weight:600;margin:.3em 0 .6em}
+h1{font-size:1.7rem}h2{font-size:1.25rem;margin-top:1.6em}
+mark{background:var(--hl);color:inherit}
+nav{display:flex;gap:20px;flex-wrap:wrap;border-bottom:1px solid var(--line);margin-bottom:18px}
+nav button{font:inherit;background:none;border:0;border-bottom:3px solid transparent;padding:8px 0;color:var(--mut);cursor:pointer}
+nav button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--head);font-weight:600}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+section[hidden]{display:none}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;background:var(--card)}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--mint);font-size:.8rem;letter-spacing:.04em;font-weight:600;color:var(--acc)}
+.btn{font:inherit;background:var(--acc);color:#fff;border:0;border-radius:4px;padding:9px 16px;cursor:pointer}
+.btn.alt{background:none;color:var(--acc);border:1px solid var(--acc)}
+input[type=text],input[type=search],select{font:inherit;color:var(--ink);background:var(--card);border:2px solid var(--line);border-radius:8px;padding:8px 10px;width:100%}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:12px}
+.row>*{flex:0 0 auto}.row input[type=search]{flex:1 1 200px}
+.card{background:var(--mint);border-radius:4px;padding:18px}
+.big{font-size:1.6rem;margin:0 0 12px}
+.sent{font-size:1.25rem}
+.opts{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.opts button{font:inherit;min-width:64px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:4px;padding:8px 12px;cursor:pointer}
+.opts button.ok{background:var(--ok);color:#fff;border-color:var(--ok)}
+.opts button.no{background:var(--bad);color:#fff;border-color:var(--bad)}
+.fb{min-height:1.6em;font-weight:bold}.fb.ok{color:var(--ok)}.fb.bad{color:var(--bad)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media (max-width:520px){.grid{grid-template-columns:1fr}}
+label{font-size:.9rem;color:var(--mut)}
+.hide{color:transparent;background:var(--line);border-radius:4px;cursor:pointer;user-select:none}
+.score{color:var(--mut)}
+@media print{nav,.row{display:none}}
+</style>
+</head>
+<body>
+<main>
+<h1>Nederlands</h1>
+<nav role="tablist">
+<button role="tab" aria-selected="true" data-t="zd">Zinsdelen</button>
+<button role="tab" aria-selected="false" data-t="lijst">Werkwoordenlijst</button>
+<button role="tab" aria-selected="false" data-t="oef">Oefen werkwoorden</button>
+<button role="tab" aria-selected="false" data-t="zin">Zinnen invullen</button>
+</nav>
+
+<section id="zd">
+<div class="scroll"><table>
+<tr><th>Afkorting</th><th>Hoe vind je het?</th><th>Voorbeeld</th></tr>
+<tr><td><b>Pv</b></td><td>Ja/nee-vraag = 1ste plaats</td><td><mark>Gaan</mark> we elke dag met de bus naar school?</td></tr>
+<tr><td><b>O</b></td><td>Ja/nee-vraag = 2de plaats</td><td>Gaan <mark>we</mark> elke dag met de bus naar school?</td></tr>
+<tr><td><b>WWG</b> (doen)</td><td>Pv + ww</td><td>Gisteren <mark>heb</mark> ik een wedstrijd <mark>gespeeld</mark>.</td></tr>
+<tr><td><b>NWG</b> (zijn)</td><td>Pv + NWD + (ww)</td><td>Na de wedstrijd <mark>waren</mark> we allemaal <mark>doodmoe</mark>. (doodmoe = NWD)</td></tr>
+<tr><td><b>LV</b></td><td>Wie/wat + Pv + O</td><td>Elke vrijdag eten we met de hele bende <mark>een frietje</mark>.<br>Elke vrijdag eten we <mark>een frietje dat gebakken wordt door de plaatselijke frituurist</mark>.</td></tr>
+<tr><td><b>MV</b></td><td>Aan/voor wie of wat + Pv + O + LV</td><td>We geven het geld voor het frietje <mark>aan de verkoper</mark>.<br>We geven het geld <mark>aan de man die al heel rijk is</mark>.</td></tr>
+<tr><td><b>BWB</b></td><td>Waar? Wanneer? Hoe? Waarom?</td><td><mark>Elke dag</mark> fiets ik <mark>met mijn nieuwe fiets</mark> <mark>naar de leuke school</mark>.</td></tr>
+</table></div>
+<h2>Oefenen</h2>
+<div class="card">
+<div class="score" id="zscore"></div>
+<p class="sent" id="zsent"></p>
+<p class="big">Welk zinsdeel is <mark id="zpart"></mark>?</p>
+<div class="opts" id="zopts"></div>
+<div class="fb" id="zfb"></div>
+<button class="btn" id="znext">Volgende</button>
+</div>
+</section>
+
+<section id="lijst" hidden>
+<h2 style="margin-top:0">Onregelmatige werkwoorden</h2>
+<div class="row">
+<input type="search" id="q" placeholder="Zoek een werkwoord…" aria-label="Zoek">
+<select id="set" aria-label="Lijst" style="width:auto"><option value="irr">Onregelmatig</option><option value="new">Nieuwe werkwoorden (regelmatig)</option></select>
+</div>
+<div class="row"><label><input type="checkbox" id="h2"> Verberg verleden tijd</label><label><input type="checkbox" id="h3"> Verberg voltooid deelwoord</label><span class="score">Klik op een verborgen vakje om het te tonen.</span></div>
+<div class="scroll"><table><thead><tr><th>Infinitief</th><th>Verleden tijd</th><th>Voltooid deelwoord</th></tr></thead><tbody id="tb"></tbody></table></div>
+</section>
+
+<section id="oef" hidden>
+<h2 style="margin-top:0">Oefen de werkwoorden</h2>
+<div class="row"><select id="oset" aria-label="Lijst" style="width:auto"><option value="irr">Onregelmatig</option><option value="new">Nieuwe werkwoorden</option></select><button class="btn alt" id="orst">Opnieuw beginnen</button></div>
+<div class="card">
+<div class="score" id="oscore"></div>
+<p class="big" id="oinf"></p>
+<div class="grid"><div><label for="a2">Verleden tijd</label><input type="text" id="a2" autocomplete="off" autocapitalize="off" spellcheck="false"></div>
+<div><label for="a3">Voltooid deelwoord</label><input type="text" id="a3" autocomplete="off" autocapitalize="off" spellcheck="false"></div></div>
+<p class="fb" id="ofb"></p>
+<button class="btn" id="ochk">Controleer</button>
+</div>
+</section>
+<section id="zin" hidden>
+<h2 style="margin-top:0">Vul de juiste vorm in</h2>
+<p>Zet het werkwoord tussen haakjes in de verleden tijd of het voltooid deelwoord, afhankelijk van de zin.</p>
+<div class="row"><button class="btn alt" id="srst">Opnieuw beginnen</button></div>
+<div class="card">
+<div class="score" id="ssc"></div>
+<p class="sent" id="ssent"></p>
+<label for="sin">Jouw antwoord</label><input type="text" id="sin" autocomplete="off" autocapitalize="off" spellcheck="false">
+<p class="fb" id="sfb"></p>
+<button class="btn" id="sbtn">Controleer</button>
+</div>
+</section>
+</main>
+<script>
+const IRR="bakken,bakte,gebakken;bannen,bande,gebannen;bederven,bedierf,bedorven;bedriegen,bedroog,bedrogen;beginnen,begon,begonnen;begraven,begroef,begraven;belijden,beleed,beleden;bergen,borg,geborgen;bevelen,beval,bevolen;bezinnen,bezon,bezonnen;bezwijken,bezweek,bezweken;bidden,bad,gebeden;bieden,bood,geboden;bijten,beet,gebeten;binden,bond,gebonden;blazen,blies,geblazen;blijken,bleek,gebleken;blijven,bleef,gebleven;blinken,blonk,geblonken;braden,braadde,gebraden;breken,brak,gebroken;brengen,bracht,gebracht;brouwen,brouwde,gebrouwen;buigen,boog,gebogen;denken,dacht,gedacht;doen,deed,gedaan;dragen,droeg,gedragen;drijven,dreef,gedreven;dringen,drong,gedrongen;druipen,droop,gedropen;duiken,dook,gedoken;dwingen,dwong,gedwongen;eten,at,gegeten;fluiten,floot,gefloten;gaan,ging,gegaan;gebieden,gebood,geboden;gelden,gold,gegolden;genezen,genas,genezen;genieten,genoot,genoten;geven,gaf,gegeven;gieten,goot,gegoten;glijden,gleed,gegleden;glimmen,glom,geglommen;graven,groef,gegraven;grijpen,greep,gegrepen;hangen,hing,gehangen;hebben,had,gehad;heffen,hief,geheven;helpen,hielp,geholpen;hijsen,hees,gehesen;houden,hield,gehouden;jagen,joeg,gejaagd;kiezen,koos,gekozen;kijken,keek,gekeken;klimmen,klom,geklommen;klinken,klonk,geklonken;knijpen,kneep,geknepen;komen,kwam,gekomen;kopen,kocht,gekocht;krijgen,kreeg,gekregen;krijsen,krees,gekresen;krimpen,kromp,gekrompen;kruipen,kroop,gekropen;kunnen,kon,gekund;lachen,lachte,gelachen;laden,laadde,geladen;laten,liet,gelaten;lezen,las,gelezen;liegen,loog,gelogen;liggen,lag,gelegen;lijden,leed,geleden;lijken,leek,geleken;lopen,liep,gelopen;meten,mat,gemeten;mijden,meed,gemeden;moeten,moest,gemoeten;mogen,mocht,gemoogd/gemogen;nijpen,neep,genepen;ontginnen,ontgon,ontgonnen;prijzen,prees,geprezen;raden,raadde,geraden;rijden,reed,gereden;rijzen,rees,gerezen;roepen,riep,geroepen;ruiken,rook,geroken;scheiden,scheidde,gescheiden;schelden,schold,gescholden;schenden,schond,geschonden;schenken,schonk,geschonken;schieten,schoot,geschoten;schijnen,scheen,geschenen;scheren,schoor,geschoren;schrijven,schreef,geschreven;schrikken,schrok,geschrokken;schuiven,schoof,geschoven;slaan,sloeg,geslagen;slapen,sliep,geslapen;slijpen,sleep,geslepen;slinken,slonk,geslonken;sluipen,sloop,geslopen;sluiten,sloot,gesloten;smelten,smolt,gesmolten;smijten,smeet,gesmeten;snijden,sneed,gesneden;snuiten,snoot,gesnoten;snuiven,snoof,gesnoven;spannen,spande,gespannen;spijten,speet,gespeten;splijten,spleet,gespleten;spreken,sprak,gesproken;springen,sprong,gesprongen;spugen,spoog,gespogen;spuiten,spoot,gespoten;staan,stond,gestaan;steken,stak,gestoken;stelen,stal,gestolen;sterven,stierf,gestorven;stijgen,steeg,gestegen;stinken,stonk,gestonken;strijden,streed,gestreden;stuiven,stoof,gestoven;treffen,trof,getroffen;trekken,trok,getrokken;vallen,viel,gevallen;vangen,ving,gevangen;varen,voer,gevaren;verdwijnen,verdween,verdwenen;vergeten,vergat,vergeten;verliezen,verloor,verloren;verschuilen,verschool,verscholen;verslinden,verslond,verslonden;verzwelgen,verzwolg,verzwolgen;verzweren,verzwoor,verzworen;vinden,vond,gevonden;vliegen,vloog,gevlogen;vragen,vroeg,gevraagd;vriezen,vroor,gevroren;wegen,woog,gewogen;werpen,wierp,geworpen;weten,wist,geweten;wijzen,wees,gewezen;willen,wilde/wou,gewild;winden,wond,gewonden;winnen,won,gewonnen;worden,werd,geworden;wreken,wreekte,gewroken;wrijven,wreef,gewreven;zeggen,zei/zegde,gezegd;zenden,zond,gezonden;zien,zag,gezien;zijn,was,geweest;zingen,zong,gezongen;zinken,zonk,gezonken;zitten,zat,gezeten;zoeken,zocht,gezocht;zuigen,zoog,gezogen;zuipen,zoop,gezopen;zwellen,zwol,gezwollen;zwemmen,zwom,gezwommen;zweren,zwoer,gezworen;zwerven,zwierf,gezworven;zwijgen,zweeg,gezwegen";
+const NEW="barbecueën,barbecuede,gebarbecued;coachen,coachte,gecoacht;crashen,crashte,gecrasht;dealen,dealde,gedeald;deleten,deletete,gedeletet;downloaden,downloadde,gedownload;googelen,googelde,gegoogeld;mailen,mailde,gemaild;managen,managede,gemanaged;piercen,piercete,gepiercet;racen,racete,geracet;recyclen,recyclede,gerecycled;saven,savede,gesaved;showen,showde,geshowd;surfen,surfte,gesurft;switchen,switchte,geswitcht;tapen,tapete,getapet;timen,timede,getimed";
+const P=s=>s.split(";").map(r=>r.split(","));
+const D={irr:P(IRR),new:P(NEW)};
+const $=id=>document.getElementById(id);
+const norm=s=>s.trim().toLowerCase().replace(/\s+/g,"");
+const pick=a=>a[Math.floor(Math.random()*a.length)];
+
+// tabs
+document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>{
+ document.querySelectorAll("nav button").forEach(x=>x.setAttribute("aria-selected",x===b));
+ ["zd","lijst","oef","zin"].forEach(t=>$(t).hidden=t!==b.dataset.t);
+ if(b.dataset.t==="oef"&&!cur)nextV();
+ if(b.dataset.t==="zin"&&!sc)nextS();
+});
+
+// zinsdelen oefenen
+const Z=[["Gaan we elke dag met de bus naar school?","Gaan","Pv"],["Gaan we elke dag met de bus naar school?","we","O"],["Gisteren heb ik een wedstrijd gespeeld.","heb … gespeeld","WWG"],["Na de wedstrijd waren we allemaal doodmoe.","waren","NWG"],["Na de wedstrijd waren we allemaal doodmoe.","doodmoe","NWD"],["Elke vrijdag eten we met de hele bende een frietje.","een frietje","LV"],["Elke vrijdag eten we een frietje dat gebakken wordt door de plaatselijke frituurist.","een frietje dat gebakken wordt door de plaatselijke frituurist","LV"],["We geven het geld voor het frietje aan de verkoper.","aan de verkoper","MV"],["We geven het geld aan de man die al heel rijk is.","aan de man die al heel rijk is","MV"],["Elke dag fiets ik met mijn nieuwe fiets naar de leuke school.","Elke dag","BWB"],["Elke dag fiets ik met mijn nieuwe fiets naar de leuke school.","met mijn nieuwe fiets","BWB"],["Elke dag fiets ik met mijn nieuwe fiets naar de leuke school.","naar de leuke school","BWB"],["Mijn zus leest elke avond een boek.","Mijn zus","O"],["Mijn zus leest elke avond een boek.","een boek","LV"],["Mijn zus leest elke avond een boek.","elke avond","BWB"],["Gisteren heeft Lisa haar vriendin een brief geschreven.","heeft … geschreven","WWG"],["Gisteren heeft Lisa haar vriendin een brief geschreven.","haar vriendin","MV"],["Gisteren heeft Lisa haar vriendin een brief geschreven.","een brief","LV"],["Gisteren heeft Lisa haar vriendin een brief geschreven.","Lisa","O"],["Gisteren heeft Lisa haar vriendin een brief geschreven.","heeft","Pv"],["Na de les zijn de leerlingen moe.","zijn","NWG"],["Na de les zijn de leerlingen moe.","moe","NWD"],["Na de les zijn de leerlingen moe.","Na de les","BWB"],["Na de les zijn de leerlingen moe.","de leerlingen","O"],["Heeft Tom gisteren zijn fiets gepoetst?","Heeft","Pv"],["Heeft Tom gisteren zijn fiets gepoetst?","Tom","O"],["Heeft Tom gisteren zijn fiets gepoetst?","gisteren","BWB"],["Heeft Tom gisteren zijn fiets gepoetst?","zijn fiets","LV"],["Is de bus al vertrokken?","Is","Pv"],["Is de bus al vertrokken?","de bus","O"],["Is de bus al vertrokken?","al","BWB"],["Hebben jullie het huiswerk gemaakt?","Hebben","Pv"],["Hebben jullie het huiswerk gemaakt?","jullie","O"],["Hebben jullie het huiswerk gemaakt?","het huiswerk","LV"],["Vorige week heeft de juf een nieuw boek voorgelezen.","heeft … voorgelezen","WWG"],["Vorige week heeft de juf een nieuw boek voorgelezen.","een nieuw boek","LV"],["Vorige week heeft de juf een nieuw boek voorgelezen.","Vorige week","BWB"],["Mijn vader heeft mijn zus een cadeau gegeven.","mijn zus","MV"],["Mijn vader heeft mijn zus een cadeau gegeven.","een cadeau","LV"],["Mijn vader heeft mijn zus een cadeau gegeven.","Mijn vader","O"],["Gisteren heb ik aan mijn oma een kaartje gestuurd.","aan mijn oma","MV"],["Gisteren heb ik aan mijn oma een kaartje gestuurd.","een kaartje","LV"],["Gisteren heb ik aan mijn oma een kaartje gestuurd.","heb … gestuurd","WWG"],["Wij hebben met de trein naar Brussel gereisd.","met de trein","BWB"],["Wij hebben met de trein naar Brussel gereisd.","naar Brussel","BWB"],["Wij hebben met de trein naar Brussel gereisd.","hebben … gereisd","WWG"],["Zij is de beste speelster van het team.","is","NWG"],["Zij is de beste speelster van het team.","de beste speelster van het team","NWD"],["Het weer wordt morgen beter.","wordt","NWG"],["Het weer wordt morgen beter.","beter","NWD"],["Het weer wordt morgen beter.","morgen","BWB"],["Het weer wordt morgen beter.","Het weer","O"],["Zonder aarzelen heeft de keeper de bal gevangen.","Zonder aarzelen","BWB"],["Zonder aarzelen heeft de keeper de bal gevangen.","de keeper","O"],["Zonder aarzelen heeft de keeper de bal gevangen.","de bal","LV"],["Zonder aarzelen heeft de keeper de bal gevangen.","heeft … gevangen","WWG"],["Heeft de bakker jullie het brood gebracht?","jullie","MV"],["Heeft de bakker jullie het brood gebracht?","het brood","LV"],["Heeft de bakker jullie het brood gebracht?","de bakker","O"],["Mijn tante bleef de hele zomer ziek.","bleef","NWG"],["Mijn tante bleef de hele zomer ziek.","ziek","NWD"],["Mijn tante bleef de hele zomer ziek.","de hele zomer","BWB"],["Door de regen zijn de straten glad geworden.","zijn … geworden","NWG"],["Door de regen zijn de straten glad geworden.","glad","NWD"],["Door de regen zijn de straten glad geworden.","Door de regen","BWB"],["De directeur heeft de leerlingen een brief meegegeven.","de leerlingen","MV"],["De directeur heeft de leerlingen een brief meegegeven.","een brief","LV"],["Hebben de bewoners een petitie aan de burgemeester overhandigd?","aan de burgemeester","MV"],["Hebben de bewoners een petitie aan de burgemeester overhandigd?","een petitie","LV"],["Hebben de bewoners een petitie aan de burgemeester overhandigd?","Hebben","Pv"]];
+const ZO=["Pv","O","WWG","NWG","NWD","LV","MV","BWB"];
+let zc,zr=0,zt=0,zdone;
+function nextZ(){zc=pick(Z);zdone=false;$("zsent").textContent=zc[0];$("zpart").textContent=zc[1];$("zfb").textContent="";$("zfb").className="fb";
+ $("zscore").textContent="Score: "+zr+" / "+zt;
+ $("zopts").innerHTML="";ZO.forEach(o=>{const b=document.createElement("button");b.textContent=o;b.onclick=()=>{
+  if(zdone)return;zdone=true;zt++;const ok=o===zc[2];if(ok)zr++;b.className=ok?"ok":"no";
+  if(!ok)[...$("zopts").children].forEach(x=>{if(x.textContent===zc[2])x.className="ok"});
+  $("zfb").textContent=ok?"Juist!":"Het juiste antwoord is "+zc[2]+".";$("zfb").className="fb "+(ok?"ok":"bad");$("zscore").textContent="Score: "+zr+" / "+zt};
+  $("zopts").appendChild(b)});}
+$("znext").onclick=nextZ;nextZ();
+
+// lijst
+function render(){const q=$("q").value.trim().toLowerCase(),h=[0,0,$("h2").checked,$("h3").checked];
+ const tb=$("tb");tb.innerHTML="";
+ D[$("set").value].filter(r=>!q||r.some(c=>c.includes(q))).forEach(r=>{const tr=document.createElement("tr");
+  r.forEach((c,i)=>{const td=document.createElement("td");td.textContent=c;
+   if(h[i]&&!q){td.className="hide";td.onclick=()=>td.className="";}tr.appendChild(td)});tb.appendChild(tr)});}
+["q","set","h2","h3"].forEach(i=>$(i).oninput=render);render();
+
+// oefenen
+let cur,left=[],good=0,tot=0,checked=false;
+function nextV(){if(!left.length)left=D[$("oset").value].slice();
+ const i=Math.floor(Math.random()*left.length);cur=left.splice(i,1)[0];checked=false;
+ $("oinf").textContent=cur[0];$("a2").value="";$("a3").value="";$("ofb").textContent="";$("ofb").className="fb";$("ochk").textContent="Controleer";
+ $("oscore").textContent="Score: "+good+" / "+tot+" · nog "+left.length+" in deze ronde";$("a2").focus();}
+const okAns=(inp,ans)=>ans.split("/").some(a=>norm(a)===norm(inp))||norm(inp)===norm(ans);
+function check(){if(checked){nextV();return}
+ checked=true;tot++;const a=okAns($("a2").value,cur[1]),b=okAns($("a3").value,cur[2]);
+ if(a&&b){good++;$("ofb").textContent="Juist!";$("ofb").className="fb ok"}
+ else{$("ofb").textContent="Fout. "+cur[0]+" – "+cur[1]+" – "+cur[2];$("ofb").className="fb bad"}
+ $("oscore").textContent="Score: "+good+" / "+tot+" · nog "+left.length+" in deze ronde";$("ochk").textContent="Volgende";}
+$("ochk").onclick=check;
+[ "a2","a3"].forEach(i=>$(i).onkeydown=e=>{if(e.key==="Enter")check()});
+$("oset").onchange=$("orst").onclick=()=>{left=[];good=0;tot=0;nextV()};
+
+// zinnen invullen
+const S=[["Gisteren ___ ik de hele dag. (slapen)","sliep"],["Vorige week ___ wij naar de zee. (gaan)","gingen"],["Hij heeft zijn sleutels ___. (verliezen)","verloren"],["Ze hebben een mooi lied ___. (zingen)","gezongen"],["Gisteren ___ ik mijn tante. (zien)","zag"],["De bakker heeft vers brood ___. (bakken)","gebakken"],["Vorige zaterdag ___ wij een film. (kijken)","keken"],["Zij is met de fiets naar huis ___. (rijden)","gereden"],["Ik heb mijn huiswerk ___. (vergeten)","vergeten"],["De ijsjes ___ in de zon. (smelten)","smolten"],["Mijn broer heeft de bal over het hek ___. (werpen)","geworpen"],["De vogels ___ over het dak. (vliegen)","vlogen"],["Gisteren ___ ik mijn best. (doen)","deed"],["Zij hebben me niet ___. (helpen)","geholpen"],["De leraar ___ ons een opdracht. (geven)","gaf"],["Heb je de brief al ___? (schrijven)","geschreven"],["Ik ___ gisteren een nieuwe fiets. (kopen)","kocht"],["Ze zijn gisteren ___. (komen)","gekomen"],["Het heeft vannacht ___. (vriezen)","gevroren"],["Tom ___ zijn zus de waarheid. (zeggen)","zei/zegde"],["Mijn vader ___ de hele avond naar de wedstrijd. (kijken)","keek"],["De kat is van het dak ___. (vallen)","gevallen"],["Hij heeft de boodschap ___. (mailen)","gemaild"],["Ik heb gisteren een film ___. (downloaden)","gedownload"],["Ze ___ het adres van het restaurant. (googelen)","googelde"],["Hij heeft de hele middag ___. (surfen)","gesurft"],["De pot ___ op de grond. (breken)","brak"],["Wij hebben een uur op de bus ___. (wachten)","gewacht"]];
+let sc,sleft=[],sg=0,st=0,sdone=false;
+function scr(){$("ssc").textContent="Score: "+sg+" / "+st+" · nog "+sleft.length+" in deze ronde"}
+function nextS(){if(!sleft.length)sleft=S.slice();sc=sleft.splice(Math.floor(Math.random()*sleft.length),1)[0];sdone=false;$("ssent").textContent=sc[0];$("sin").value="";$("sfb").textContent="";$("sfb").className="fb";$("sbtn").textContent="Controleer";scr();$("sin").focus();}
+function chkS(){if(sdone){nextS();return}sdone=true;st++;const ok=okAns($("sin").value,sc[1]);if(ok)sg++;
+ $("sfb").textContent=ok?"Juist!":"Fout. Het juiste antwoord is: "+sc[1].replace("/"," of ");$("sfb").className="fb "+(ok?"ok":"bad");$("sbtn").textContent="Volgende";scr();}
+$("sbtn").onclick=chkS;$("sin").onkeydown=e=>{if(e.key==="Enter")chkS()};
+$("srst").onclick=()=>{sleft=[];sg=0;st=0;nextS()};
+</script>
+</body>
+</html>
